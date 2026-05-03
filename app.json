@@ -1,4 +1,9 @@
 {
   "name": "Dolores",
-  "displayName": "Dolores"
+  "displayName": "Dolores",
+  "extra": {
+    "eas": {
+      "projectId": "536bb1be-ee14-41ab-9ce7-caf460176491"
+    }
+  }
 }

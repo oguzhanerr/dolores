@@ -6,19 +6,19 @@
   },
   "chart": {
     "noData": {
-      "buttonText": "Start entering data now",
-      "description": "You haven't entered any data yet."
+      "buttonText": "Let's get started!",
+      "description": "Nothing here yet, babyless bestie! Start tracking and Dolores will do the rest ✨"
     },
     "noTemperature": {
-      "description": "You haven't entered any temperature data yet."
+      "description": "No temperature data yet! Pop that thermometer in every morning and we'll sort you out 🌡️"
     },
-    "tutorial": "You can swipe the chart to view more dates."
+    "tutorial": "Swipe the chart to see more dates!"
   },
   "cycleDay": {
     "bleeding": {
-      "exclude": "You can exclude this value if it's not menstrual bleeding",
+      "exclude": "Exclude this if it's not menstrual bleeding (we won't hold it against you)",
       "heaviness": {
-        "description": "How heavy is the bleeding?",
+        "description": "How heavy is it today?",
         "symptoms": {
           "heavy": "heavy",
           "light": "light",
@@ -29,16 +29,16 @@
       }
     },
     "bleedingPrediction": {
-      "day_one": "Your period is likely to start today or tomorrow.",
-      "day_other": "Your period is likely to start today or within the next {{count}} days.",
-      "day_zero": "Your period is likely to start today.",
-      "future": "Your next period is likely to start in {{start}} to {{end}} days.",
-      "past": "Based on your documented data, your period was likely to start between {{start}} and {{end}}."
+      "day_one": "Oi period princess, it's basically here! Today or tomorrow, stock up on snacks 🐬✨",
+      "day_other": "Babyless bestie! Your period's coming within {{count}} days. Be prepared!",
+      "day_zero": "Cycle day 1! The red carpet has arrived 🎉 You've got this, menstruating missy!",
+      "future": "Luteal loveliness, your next period is {{start}} to {{end}} days away. Enjoy the calm!",
+      "past": "Based on your data, your period was due between {{start}} and {{end}} days ago."
     },
     "cervix": {
-      "exclude": "You can exclude this value if you don't want to use it for fertility detection.",
+      "exclude": "Exclude this if you'd rather not use it for fertility detection. No pressure!",
       "firmness": {
-        "description": "When it's hard, it might feel like the tip of your nose",
+        "description": "Hard like the tip of your nose, or soft like your earlobe?",
         "symptoms": {
           "hard": "hard",
           "soft": "soft"
@@ -46,7 +46,7 @@
         "title": "firmness"
       },
       "opening": {
-        "description": "Is your cervix open or closed?",
+        "description": "Open or closed down there?",
         "symptoms": {
           "closed": "closed",
           "medium": "medium",
@@ -55,7 +55,7 @@
         "title": "opening"
       },
       "position": {
-        "description": "How high up in the vagina is the cervix?",
+        "description": "High or low today?",
         "symptoms": {
           "high": "high",
           "low": "low",
@@ -66,7 +66,7 @@
     },
     "desire": {
       "intensity": {
-        "description": "How would you rate your sexual desire?",
+        "description": "How's your desire today?",
         "symptoms": {
           "high": "high",
           "low": "low",
@@ -76,27 +76,27 @@
       }
     },
     "fertilityStatus": {
-      "fertile": "fertile",
-      "fertileUntilEvening": "Fertile phase ends in the evening",
-      "infertile": "infertile",
-      "periOvu": "We were not able to detect both a temperature shift and cervical mucus or cervix shift.",
-      "periOvuUntilEvening": "We detected a temperature shift ($t(cycleDay.fertilityStatus.temperatureShift, {\"count\": {{rule}} }) temperature rule), as well as a cervical mucus/cervix shift according to the sympto-thermal method. In the evening today you may assume infertility, but always remember to double-check for yourself. Make sure the data makes sense to you.",
-      "postOvu": "We detected a temperature shift ($t(cycleDay.fertilityStatus.temperatureShift, {\"count\": {{rule}} })) temperature rule), as well as a cervical mucus/cervix shift according to the sympto-thermal method. You may assume infertility, but always remember to double-check for yourself. Make sure the data makes sense to you.",
-      "preOvu": "According to the sympto-thermal method, you may assume 5 days of infertility at the beginning of your cycle, provided you don't observe any fertile cervical mucus or cervix values.",
+      "fertile": "FERTILE!! Wrap it up, period princess!!",
+      "fertileUntilEvening": "Fertile phase ends tonight. Nearly safe, menstruating missy!",
+      "infertile": "INFERTILE!! babyless bestie status confirmed!!",
+      "periOvu": "Dolores couldn't detect both a temperature shift and a mucus/cervix shift yet. Keep tracking!",
+      "periOvuUntilEvening": "Temperature shift detected ($t(cycleDay.fertilityStatus.temperatureShift, {\"count\": {{rule}} }) rule) plus a mucus/cervix shift! By this evening you should be in the clear. Always double-check though, luteal loveliness!",
+      "postOvu": "Temperature shift detected ($t(cycleDay.fertilityStatus.temperatureShift, {\"count\": {{rule}} }) rule) plus a mucus/cervix shift! You should be safe, but always use your brain too, babyless bestie!",
+      "preOvu": "You've got 5 infertile days at the start of your cycle according to the sympto-thermal method. As long as you're not seeing fertile mucus or cervix signs!",
       "temperatureShift_one": "1st exception",
       "temperatureShift_other": "2nd exception",
       "temperatureShift_zero": "regular",
-      "unknown": "We cannot show any cycle information because no period data has been added."
+      "unknown": "No cycle info yet! Add some period data and Dolores will get to work ✨"
     },
     "mood": {
       "feelings": {
-        "description": "How did you feel today?",
+        "description": "How are you feeling today?",
         "symptoms": {
           "angry": "angry",
           "anxious": "anxious",
           "balanced": "balanced",
           "energetic": "energetic",
-          "fatigue": "fatigue",
+          "fatigue": "exhausted",
           "fine": "fine",
           "happy": "happy",
           "other": "other",
@@ -106,9 +106,9 @@
       }
     },
     "mucus": {
-      "exclude": "You can exclude this value if you don't want to use it for fertility detection",
+      "exclude": "Exclude this if you'd rather not use it for fertility detection!",
       "feeling": {
-        "description": "What does your vaginal entrance feel like?",
+        "description": "How does your vaginal entrance feel?",
         "symptoms": {
           "dry": "dry",
           "nothing": "nothing",
@@ -125,7 +125,7 @@
         "4": "S+"
       },
       "texture": {
-        "description": "Looking at and touching your cervical mucus, which describes it best?",
+        "description": "What does your cervical mucus look and feel like?",
         "symptoms": {
           "creamy": "creamy",
           "eggWhite": "egg white",
@@ -135,11 +135,11 @@
       }
     },
     "note": {
-      "description": "Anything you want to add for the day?"
+      "description": "Anything you want to remember about today?"
     },
     "pain": {
       "feelings": {
-        "description": "How did your body feel today?",
+        "description": "Any pain or discomfort today?",
         "symptoms": {
           "backache": "backache",
           "cramps": "cramps",
@@ -177,44 +177,44 @@
     },
     "subTitle": "Cycle day {{cycleDay}}",
     "symptomEditModal": {
-      "dataDeleted": "Symptom data was deleted",
-      "dataSaved": "Symptom data was saved",
+      "dataDeleted": "Symptom data deleted!",
+      "dataSaved": "Saved! You're so on top of this ✨",
       "enter": "Enter",
       "learnMore": {
         "generalInfo": {
-          "chartNfp": "On the chart, you can track fertility signs. When both a valid temperature shift and a cervical mucus or cervix shift have been detected, an orange line will be displayed on the chart. This indicates the end of the peri-ovulatory and the beginning of the post-ovulatory phase.",
-          "cycleRelation": "It may be influenced by or have an impact on your menstrual cycles and its hormonal changes.",
-          "excludeExplainer": "You can exclude these values, so they won't be taken into account for any fertility calculation.",
-          "nfpThinkForYourselfReminder": "When - on a daily/regular basis - you track:\n1. your basal body temperature,\n2. your cervical mucus OR your cervix,\n3. and menstrual bleeding,\nthe app helps you identify in which phase of the menstrual cycle you are.\n\nDolores makes period predictions for you and helps you apply the sympto-thermal method for fertility awareness. But please remember that this app is made by humans, and humans make mistakes. Always think for yourself: \"Does this make sense?\" Remember, you don't need an app to understand your cycle! However, Dolores wants to support you and make period tracking easier, more transparent and secure.\n\nPlease find more info on the sympto-thermal method in <0>{{urlText}}</0>.",
-          "noNfpSymptom": "The app allows you to track this symptom for your information, it is not taken into account for any calculation. On the chart you can check how often you track this symptom.\n\nIf you are curious to learn more about the sympto-thermal method that is used for fertility tracking within the app, you can visit <0>{{urlText}}</0>."
+          "chartNfp": "On the chart you can track your fertility signs. When both a temperature shift and a mucus/cervix shift are detected, a line appears on the chart showing the end of the peri-ovulatory phase.",
+          "cycleRelation": "This can be linked to where you are in your cycle and your hormonal changes throughout the month.",
+          "excludeExplainer": "You can exclude values so they won't affect any fertility calculations.",
+          "nfpThinkForYourselfReminder": "When you track daily:\n1. your basal body temperature,\n2. your cervical mucus OR your cervix,\n3. and menstrual bleeding,\nDolores helps you identify which phase of your cycle you're in.\n\nDolores makes predictions and helps you apply the sympto-thermal method. But this app is made by humans, and humans make mistakes! Always think for yourself. You don't need an app to understand your cycle. But Dolores wants to help make it easier!\n\nMore info on the sympto-thermal method at <0>{{urlText}}</0>.",
+          "noNfpSymptom": "This symptom is tracked for your own info and isn't used in any fertility calculations. Curious about the sympto-thermal method? Visit <0>{{urlText}}</0>."
         },
         "symptoms": {
           "bleeding": {
-            "description": "Tracking menstrual bleeding allows you to know the beginning and the end of a menstrual cycle.\nAfter tracking at least 3 menstrual cycles, Dolores will give you an overview of\n · how long your cycles last on average (in \"stats\")\n· whether the length of your cycles varied significantly (in \"stats\" and in bleeding predictions)\n· predict your next 3 cycles with a range of 3 or 5 days (on home screen and \"calendar\") if this functionality is enabled in the customization settings.\n\nThe app allows you to track different intensities of bleeding. On the chart and on the calendar, bleeding values are colored in different shades of red. The darker, the more intense your bleeding. Every bleeding value that is not excluded is taken into account for fertility calculation and period predictions.\n\nExcluding bleeding values is for tracking bleeding when it's not marking the start of a new cycle or the continuation of menstrual bleeding, e.g. bleeding caused by ovulation or a miscarriage."
+            "description": "Tracking bleeding helps you know when your cycle starts and ends!\n\nAfter 3 cycles, Dolores will show you:\n· How long your cycles are on average\n· Whether your cycle length varies\n· Predictions for your next 3 cycles\n\nYou can track different intensities. On the chart, darker red means heavier bleeding. Every non-excluded bleeding value counts towards your fertility calculations and predictions.\n\nExclude bleeding values if they're not proper menstrual bleeding (like ovulation spotting)."
           },
           "cervix": {
-            "description": "The cervix is located inside of the body at the end of the vaginal canal, between the vagina and the uterus.\n\nTracking how open or closed and how firm or soft the cervix feels can help determine in which phase of the menstrual cycle you are.\n\nBy default, the secondary symptom the app uses for the sympto-thermal method is cervical mucus, but you can change it to cervix in \"Settings\" -> \"Customization\".\n\n· How to identify a fertile cervix?\nA fertile cervix is open and feels soft like your earlobes. In contrast, an infertile cervix feels closed and hard, like the tip of your nose. If the cervix feels anything other than closed and hard, Dolores takes it as a sign of fertility. On the chart, a fertile cervix is colored in dark yellow, and infertile cervix is colored in light yellow.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+            "description": "Your cervix sits at the end of your vaginal canal.\n\nTracking how open/closed and firm/soft it feels helps you know which phase you're in.\n\nFertile cervix: open and soft like your earlobe. Infertile cervix: closed and hard like the tip of your nose. Anything other than closed and hard and Dolores counts it as fertile!\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
           },
           "desire": {
-            "description": "The app allows you to track sexual desire independently from sexual activity.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+            "description": "Track your sexual desire separately from activity!\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
           },
           "mood": {
-            "description": "The app allows you to track your mood.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+            "description": "Track how you're feeling! Your mood can shift throughout your cycle.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
           },
           "mucus": {
-            "description": "Observing and tracking cervical mucus can help determine in which phase of the menstrual cycle you are.\n\nBy default the secondary symptom the app uses for the sympto-thermal method is cervical mucus. You can change this in the customization settings.\n\n· How to identify fertile cervical mucus?\nTracking the feeling and the texture of your cervical mucus on a daily basis helps you identify changes of the quality of the cervical mucus. The values you enter for both feeling and texture of your cervical mucus are combined by Dolores into one of five values following the sympto-thermal method.\n\nFrom least to most fertile quality:\n· t = (dry feeling + no texture),\n· ∅ = (no feeling + no texture),\n· f = (wet feeling + no texture),\n· S = (no OR wet feeling + creamy texture),\n· S+ = (any feeling + egg white texture) OR (slippery feeling + any texture).\n\nOn the chart, cervical mucus is colored in blue: the darker the shade of blue the more fertile the quality of your cervical mucus.\n\nPlease note that Dolores does not yet support \"parenthesis values\": According to the sympto-thermal method, you can qualify a cervical mucus value by putting parentheses around it, to indicate that it doesn't fully meet the descriptors of one of the five categories, and instead is in between. This functionality will be supported in the future.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+            "description": "Tracking cervical mucus helps you know which phase you're in!\n\nThe feeling and texture you enter are combined by Dolores into one of five values:\n\nFrom least to most fertile:\n· t = (dry + no texture)\n· Ø = (nothing + no texture)\n· f = (wet + no texture)\n· S = (nothing or wet + creamy)\n· S+ = (any feeling + egg white) OR (slippery + any texture)\n\nDarker blue on the chart means more fertile mucus!\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
           },
           "note": {
-            "description": "Note allows you to track any extra information you want to save. It is the only category that can store information for a date in the future. This can be helpful for reminding you of an appointment."
+            "description": "Track anything you want to remember! Notes are the only thing you can add for future dates too."
           },
           "pain": {
-            "description": "The app allows you to keep track of different kinds of pain you experience.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+            "description": "Track any pain or discomfort. Your body is doing a lot!\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
           },
           "sex": {
-            "description": "The app allows you to track sex independently from sexual desire. You can differentiate between masturbation and sex with a partner/partners. Here you can also track your contraceptive method(s). Only sexual activity will be shown in the \"chart\" section, lighter purple indicating solo sex and darker purple partner sex. Did you know that having an orgasm can help release cramps?"
+            "description": "Track sexual activity separately from desire! You can log solo or partnered activity, and which contraceptives you used. Only activity shows in the chart, with lighter purple for solo and darker purple for partnered. Fun fact: orgasms can help with cramps!"
           },
           "temperature": {
-            "description": "One of the body signs you need to track for knowing your fertility status is your basal body temperature. The body temperature changes over the course of a menstrual cycle, it rises after ovulation.\n\nBy default, the secondary symptom is cervical mucus, but you can change it to cervix in \"Settings\" -> \"Customization\".\n\n· What is basal body temperature?\nIt's your temperature after lying still for at least 6 hours. For many, this is when they are waking up in the morning after sleeping at least 6 hours and before getting up.\n\n· Which thermometer should be used?\nThe thermometer must indicate 2 decimal places.\n\n· How to measure?\nYou can measure rectally, vaginally or orally. If you chose rectal or vaginal measurement, you need to measure for at least 3 minutes. If you chose oral measurement, you should measure for at least 5 minutes. Pick one way and stick to it.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+            "description": "Your basal body temperature changes across your cycle and rises after ovulation!\n\n· What is basal body temperature?\nYour temperature after at least 6 hours lying still. Usually first thing in the morning before getting up.\n\n· Which thermometer?\nOne that shows 2 decimal places!\n\n· How to measure?\nRectally, vaginally, or orally. Rectal or vaginal: at least 3 minutes. Oral: at least 5 minutes. Pick one and stick to it!\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
           }
         },
         "title": "Learn more"
@@ -223,23 +223,23 @@
       "save": "Save"
     },
     "temperature": {
-      "description": "Take your temperature right after waking up, before getting out of bed",
-      "exclude": "You can exclude this value if you don't want to use it for fertility detection",
-      "note": "Is there anything that could have influenced this value, such as bad sleep or alcohol consumption?",
+      "description": "Take your temperature right after waking up, before getting out of bed!",
+      "exclude": "Exclude this if you don't want it used for fertility detection",
+      "note": "Anything that might have affected this reading? Bad sleep, alcohol, a wild night out?",
       "time": "Time",
       "warning": {
-        "outOfChartRange": "This temperature value is too high or low to be shown on the temperature chart.",
-        "outOfUserDefinedRange": "This temperature value is out of the current range for the temperature chart. You can change the range in the settings."
+        "outOfChartRange": "This temperature is too high or low to show on the chart!",
+        "outOfUserDefinedRange": "This temperature is outside your chart range. You can change the range in settings."
       }
     },
     "today": "Today"
   },
   "labels": {
     "bleedingPrediction": {
-      "noPrediction": "As soon as you have tracked 3 menstrual cycles, Dolores will make predictions for the next ones."
+      "noPrediction": "Three cycles and Dolores gets psychic! Keep tracking, period princess 🔮✨"
     },
     "home": {
-      "addDataForToday": "add data for today",
+      "addDataForToday": "spill the tea 🐬✨",
       "cycleDay": " day of your cycle",
       "cyclePhase": " cycle phase - "
     }
@@ -253,15 +253,15 @@
   "password": {
     "backupReminder": {
       "android": "After the password is updated the app will automatically restart.",
-      "ios": "After the password is updated the app will automatically close. Please reopen it manually."
+      "ios": "After the password is updated the app will automatically close. Reopen it manually!"
     },
     "backupReminderChangePassword": {
-      "text": "Just to be safe, please backup your data using the export function before making any changes to your password.\nLonger passwords are better! Consider using a passphrase.\nPlease also make sure you do not lose your password. There is no way to recover your data if you do.\nMaking any changes to your password setting will keep your data as it was before.\n",
-      "title": "Read this before making changes to your password"
+      "text": "Export your data first just to be safe!\nLonger passwords are better. Use a passphrase!\nDon't lose your password. There's no way to recover your data without it.\nChanging your password keeps all your existing data intact.\n",
+      "title": "Read this before changing your password!"
     },
     "backupReminderDeletePassword": {
-      "text": "Deleting your password means your data will no longer be encrypted.\nJust to be safe, please backup your data using the export function before deleting your password.\nMaking any changes to your password setting will keep your data as it was before and restart the app.\n",
-      "title": "Read this before deleting your password"
+      "text": "Deleting your password means your data won't be encrypted anymore.\nExport your data first just to be safe!\nAll your data stays intact when you delete the password.\n",
+      "title": "Read this before deleting your password!"
     },
     "buttons": {
       "create": "Set password",
@@ -270,35 +270,35 @@
       "update": "Change password"
     },
     "changePassword": {
-      "passwordsDontMatch": "Password and confirmation don't match",
-      "placeholder": "Please enter a new password",
-      "placeholderConfirmation": "Please confirm your password"
+      "passwordsDontMatch": "Passwords don't match!",
+      "placeholder": "Enter a new password",
+      "placeholderConfirmation": "Confirm your password"
     },
     "createPassword": {
-      "textPasswordNotSet": "Encrypt the app's database with a password. You need to enter the password every time the app is started.",
-      "textPasswordSet": "Password protection and database encryption is currently enabled",
+      "textPasswordNotSet": "Encrypt the database with a password. You'll need it every time the app starts.",
+      "textPasswordSet": "Password protection and encryption is currently enabled!",
       "title": "App password"
     },
     "deleteDataDialog": {
-      "confirm": "Yes, I am sure",
-      "text": "Are you absolutely sure you want to permanently delete all your data?",
+      "confirm": "Yes, I'm sure",
+      "text": "Are you absolutely sure you want to permanently delete all your data? There's no going back!",
       "title": "Are you sure?"
     },
     "forgotPasswordDialog": {
       "cancel": "Cancel",
       "confirm": "Yes, delete all my data",
-      "text": "If you've forgotten your password, unfortunately, there is nothing we can do to recover your data, because it is encrypted with the password only you know. You can, however, delete all your encrypted data and start fresh. Once all data has been erased, you can set a new password in the settings, if you like.",
+      "text": "If you've forgotten your password, unfortunately there's nothing we can do to recover your data. It's encrypted with your password only. You can delete everything and start fresh though. After that you can set a new password in settings!",
       "title": "Forgot your password?"
     },
     "incorrectPasswordDialog": {
-      "text": "That password is incorrect.",
-      "title": "Password incorrect",
+      "text": "That password isn't right!",
+      "title": "Wrong password",
       "tryAgain": "Try again"
     },
     "unlockApp": {
       "forgotPassword": "Forgot your password?",
-      "placeholder": "Enter password here",
-      "title": "Unlock app"
+      "placeholder": "Enter password",
+      "title": "Unlock Dolores"
     }
   },
   "shared": {
@@ -314,23 +314,23 @@
   "sideMenu": {
     "about": {
       "credits": {
-        "madeBy": "Made by:",
-        "text": "We love the Dolores team. Thanks and lots of <3 to all of our contributors. Thanks to Paula Härtel for the symptom tracking icons. All the other icons from:",
+        "madeBy": "Made with love by:",
+        "text": "Dolores was built with love. Thanks to Paula Härtel for the symptom tracking icons. All other icons from:",
         "title": "Credits"
       },
       "donate": {
         "button": "Donate here",
-        "text": "Dolores is developing this app on a volunteer basis. We are always grateful for support. This could mean contributing to the code, giving feedback, suggesting improvements or features, testing or donating. It helps and motivates us maintaining this app and developing new features. Thank you for your support!",
+        "text": "Dolores was made with love and a lot of caffeine. If you'd like to support the original Drip project, you can contribute to the code, give feedback, or donate. Every bit helps!",
         "title": "Support us"
       },
       "intro": {
-        "contact": "\nIf your issue is not listed, don't hesitate to contact us via email. You can also contribute to the code base on Gitlab and visit our website.",
+        "contact": "\nIf your issue isn't listed, get in touch by email. You can also contribute to the code on Gitlab!",
         "faq": "FAQ",
-        "text": "Please note that your data is stored locally on your phone and not on a server. This means your data cannot be read by anyone else unless they have access to your phone. We want to ensure that you stay in control of your own data. If you are planning to switch or reset your phone, please remember to export your data before doing so. You can reinstall the app afterwards and import your data.\n\nIf you encounter any issues, please take a look at our Frequently Asked Questions page."
+        "text": "Your data is stored locally on your phone and nowhere else. Nobody can read it but you. If you're switching or resetting your phone, export your data first!\n\nIf something's gone wrong, check our FAQ."
       },
       "philosophy": {
-        "text": "Dolores makes period predictions for you and helps you apply the sympto-thermal method for fertility awareness. But please remember that this app is made by humans, and humans make mistakes. Always think for yourself: \"Does this make sense?\" Remember, you don't need an app to understand your cycle! However, Dolores wants to support you and make period tracking easier, more transparent and secure.",
-        "title": "Remember to think for yourself"
+        "text": "Dolores helps you track your cycle and apply the sympto-thermal method for fertility awareness. But this app is made by humans, and humans make mistakes! Always think for yourself. You don't need an app to understand your body. But Dolores is here to make it easier, more transparent, and more fun!",
+        "title": "Think for yourself!"
       },
       "title": "About",
       "version": {
@@ -342,7 +342,7 @@
     },
     "license": {
       "text": "Copyright (C) {{currentYear}} Heart of Code e.V.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details:",
-      "title": "Dolores an open-source cycle tracking app"
+      "title": "Dolores - an open-source cycle tracking app"
     },
     "menuItems": {
       "about": "About",
@@ -352,63 +352,63 @@
     },
     "privacyPolicy": {
       "dataUse": {
-        "text": "Dolores respects and celebrates your privacy. There is no collection of usage data or personal information, no ads, no spyware. Dolores can store data related to menstrual health locally on your device.\n\nThis includes:\n• settings\n• menstrual cycle tracking data\n\nThe data is used to display statistics and apply fertility awareness rules. This data cannot be accessed by other apps.\n\nIf you wish to delete all your app data you can do so by navigating to Settings, Data and Delete app data. This can also be done by uninstalling the app.",
+        "text": "Dolores respects your privacy completely. No usage data, no personal info, no ads, no spyware. Your data lives on your device only.\n\nThis includes:\n• settings\n• menstrual cycle tracking data\n\nThe data is used to show stats and apply fertility awareness rules. No other app can access it.\n\nTo delete everything, go to Settings, Data, and Delete app data. Or just uninstall the app!",
         "title": "Data use"
       },
       "intro": {
-        "text": "This Privacy Policy sets out how the app Dolores uses and protects your personal data that you generate and store within the app.",
+        "text": "This Privacy Policy explains how Dolores uses and protects your personal data.",
         "title": "Introduction"
       },
       "permissions": {
-        "text": "For using reminders in Dolores you need to allow push notifications. If you don't want to use this feature you simply don't allow notifications for the app.",
+        "text": "To use reminders in Dolores you need to allow push notifications. If you don't want reminders, just don't allow them!",
         "title": "Permissions"
       },
       "title": "Privacy Policy",
       "transparency": {
-        "text": "You can read through the source code of Dolores to ensure the given information is correct. The source code is like a recipe: It tells you how much and what kind of ingredients you need and how you prepare them to cook a tasty meal or program a funky app.\n\nBuon appetito!",
+        "text": "You can read through Dolores's source code to check everything we've said is true. The source code is like a recipe: it shows you exactly what goes in and how it's made.\n\nBuon appetito!",
         "title": "Transparency"
       }
     },
     "settings": {
       "customization": {
         "fertilityPhases": {
-          "description": "If you enter menstrual bleeding, temperature and cervical mucus or cervix data according to the sympto-thermal method, Dolores will calculate cycle phases with the provided data.",
+          "description": "If you track bleeding, temperature and cervical mucus or cervix using the sympto-thermal method, Dolores will calculate your cycle phases!",
           "disabledModal": {
-            "description": "To use fertility phases calculation please enable both temperature tracking and either cervical mucus or cervix tracking above.",
-            "title": "Disabled"
+            "description": "To use fertility phase calculation, enable temperature tracking and either cervical mucus or cervix tracking above.",
+            "title": "Not enabled yet!"
           },
-          "off": "If you switch this on, Dolores will show fertility related information.",
-          "on": "If you switch this off, Dolores will not show fertility related information.",
+          "off": "Switch this on and Dolores will show your fertility info!",
+          "on": "Switch this off and Dolores will hide fertility info.",
           "title": "Fertility phases calculation"
         },
         "infertileDaysInfo": {
-          "note": "Dolores applies the sympto-thermal method for calculating infertile days at the start of the cycle (see <0>{{urlText}}</0> for more info). However, Dolores does not currently apply the so called 20-day-rule, which determines infertile days at the cycle start from past cycle lengths in case no past sympto-thermal info is available.",
+          "note": "Dolores uses the sympto-thermal method to calculate infertile days at the start of your cycle (see <0>{{urlText}}</0> for more). Note: Dolores doesn't yet apply the 20-day-rule for cycle starts without sympto-thermal data.",
           "title": "Infertile days at cycle start"
         },
         "periodPrediction": {
-          "off": "There are no predictions for menstrual cycles displayed. If turned on, the calendar and the home screen will display period predictions.",
-          "on": "Dolores predicts the starting days of the next 3 menstrual bleedings based on statistics if you previously tracked at least 3 complete cycles.",
+          "off": "No period predictions are shown. Turn this on to see predictions on the calendar and home screen!",
+          "on": "Dolores predicts your next 3 periods based on your past cycles. You need at least 3 complete cycles tracked!",
           "title": "Period predictions"
         },
         "secondarySymptom": {
           "alert": {
-            "textFertilityTrackingDisabled": "To set a secondary symptom please first enable the cervical mucus or cervix tracking category as well as temperature and fertility phases calculation above.",
-            "textMissingSecondarySymptoms": "To switch the secondary symptom both cervical mucus and cervix need to be enabled above.",
-            "title": "Disabled"
+            "textFertilityTrackingDisabled": "To set a secondary symptom, first enable cervical mucus or cervix tracking, plus temperature and fertility phase calculation above.",
+            "textMissingSecondarySymptoms": "To switch secondary symptom, both cervical mucus and cervix need to be enabled above.",
+            "title": "Not enabled yet!"
           },
-          "text": "Please choose your preferred secondary symptom for fertility detection according to the sympto-thermal method:",
+          "text": "Choose your preferred secondary symptom for fertility detection:",
           "title": "Secondary symptom"
         },
         "temperatureScale": {
           "description": "Change the minimum and maximum value for the temperature chart.",
           "disabled": {
-            "description": "To use the temperature scale please first enable temperature tracking above.",
-            "title": "Disabled"
+            "description": "Enable temperature tracking above to use the temperature scale!",
+            "title": "Not enabled yet!"
           },
-          "saveError": "Could not save temperature scale settings",
+          "saveError": "Couldn't save temperature scale settings",
           "title": "Temperature scale"
         },
-        "title": "Customization",
+        "title": "Customisation",
         "titleSymptoThermalMethod": "Sympto-thermal method settings",
         "trackingCategories": {
           "title": "Tracking categories"
@@ -419,27 +419,27 @@
           "dialog": {
             "cancel": "Cancel",
             "confirm": "Delete app data permanently",
-            "message": "Please note that deletion of the app data is permanent and irreversible. We recommend exporting existing data before deletion.",
-            "title": "Do you want to delete app data from this phone?"
+            "message": "Deleting app data is permanent and cannot be undone! We recommend exporting your data first.",
+            "title": "Delete all data from this phone?"
           },
           "error": {
-            "delete": "Could not delete data",
-            "noData": "There is no data to delete"
+            "delete": "Couldn't delete data",
+            "noData": "There's no data to delete!"
           },
-          "subTitle": "Delete app data from this phone",
+          "subTitle": "Delete all app data from this phone",
           "success": {
-            "message": "App data successfully deleted"
+            "message": "App data deleted successfully!"
           },
           "title": "Delete app data"
         },
         "export": {
           "button": "Export data",
           "error": {
-            "conversionFailed": "Could not convert data to CSV",
-            "noData": "There is no data to export",
-            "sharingFailed": "There was a problem sharing the data export file"
+            "conversionFailed": "Couldn't convert data to CSV",
+            "noData": "No data to export yet!",
+            "sharingFailed": "There was a problem sharing the export file"
           },
-          "text": "Export data in CSV format for backup or other use",
+          "text": "Export your data as a CSV file for backup or other use",
           "title": "My Dolores data export"
         },
         "import": {
@@ -447,20 +447,20 @@
           "dialog": {
             "cancel": "Cancel",
             "delete": "Import and delete existing",
-            "message": "There are two options for the import:\n\n1. Keep existing cycle days and replace only the ones in the import file.\n\n2. Delete all existing cycle days and import cycle days from file",
+            "message": "Two options for import:\n\n1. Keep existing cycle days and replace only the ones in the import file.\n\n2. Delete all existing cycle days and import from file.",
             "replace": "Import and replace",
             "title": "Keep existing data?"
           },
           "error": {
-            "couldNotOpenFile": "Could not open file",
-            "futureEdit": "Future dates may only contain a note, no other symptoms",
+            "couldNotOpenFile": "Couldn't open file",
+            "futureEdit": "Future dates can only contain a note, no other symptoms",
             "incorrectColumns": "Expected CSV column titles to be {{incorrectColumns}}",
             "noDataImported": "{{message}}\n\nNo data was imported or changed"
           },
           "segmentExplainer": "Import data in CSV format",
           "success": {
-            "message": "Data successfully imported",
-            "title": "Success"
+            "message": "Data imported successfully!",
+            "title": "Done!"
           }
         }
       },
@@ -473,8 +473,8 @@
       },
       "menuItem": {
         "customization": {
-          "name": "Customization",
-          "text": "Define how you want to use Dolores"
+          "name": "Customisation",
+          "text": "Set up Dolores to work the way you want"
         },
         "dataManagement": {
           "name": "Data",
@@ -500,22 +500,22 @@
       "reminders": {
         "periodReminder": {
           "alert": {
-            "text": "To use the period reminder please first enable period predictions in the customization settings.",
-            "title": "Period predictions turned off"
+            "text": "To use the period reminder, first enable period predictions in customisation settings!",
+            "title": "Period predictions not enabled"
           },
-          "notification": "Your next period is likely to start in {{advanceNoticeDays}} to {{daysToEndOfPrediction}} days.",
-          "reminderText": "Reminder set for $t(shared.day) before your next period is likely to start.",
-          "reminderTextDisabled": "Set a reminder before your next period is likely to start.",
-          "title": "Next period reminder"
+          "notification": "Oi period princess! Your period's arriving in {{advanceNoticeDays}} to {{daysToEndOfPrediction}} days. Stock up on snacks 🐬✨",
+          "reminderText": "Reminder set for $t(shared.day) before your period crashes the party!",
+          "reminderTextDisabled": "Set a reminder before your next period shows up uninvited.",
+          "title": "Period incoming!"
         },
         "temperatureReminder": {
           "alert": {
-            "text": "To use the temperature reminder please first enable the temperature tracking category in the customization settings.",
-            "title": "Temperature turned off"
+            "text": "To use the temperature reminder, first enable temperature tracking in customisation settings!",
+            "title": "Temperature tracking not enabled"
           },
-          "noTimeSet": "Set a time for a daily reminder to take your temperature",
-          "notification": "Record your morning temperature",
-          "timeSet": "Daily reminder set for {{time}}",
+          "noTimeSet": "Set a time for your daily temperature check, luteal loveliness!",
+          "notification": "Morning temp time, babyless bestie! Don't skip it 🌡️✨",
+          "timeSet": "Daily reminder set for {{time}}. You're so on it!",
           "title": "Temperature reminder"
         }
       },
@@ -528,9 +528,9 @@
       "cycleLength": "Cycle length",
       "cycleStart": "Cycle start"
     },
-    "footnote": "Based on the standard deviation of the length of all your tracked cycles, Dolores calculates a range for the start day of the next 3 cycles.  The range is 3 days if your standard deviation is less than 1.5 and 5 days if the value is greater than 1.5.\n\nThe standard deviation tells you how much the length of your cycles varies. 0 means that all your cycles are exactly the same length and the higher the value, the more the cycle length varies.",
-    "intro": "Basic statistics about the length of your cycles.",
-    "noData": "At least one completed cycle is needed to display stats.",
+    "footnote": "Dolores calculates a range for your next 3 cycle start days based on the standard deviation of your past cycles. The range is 3 days if your standard deviation is under 1.5, and 5 days if it's over.\n\nStandard deviation tells you how much your cycle length varies. 0 means they're always exactly the same length!",
+    "intro": "Your cycle stats, period princess! ✨",
+    "noData": "Track at least one complete cycle to see your stats!",
     "overview": {
       "average": "Average cycle",
       "completedCycles": "completed\ncycles",
@@ -542,14 +542,14 @@
     "showStats": "Show period details"
   },
   "symptoms": {
-    "bleeding": "bleeding",
+    "bleeding": "the red",
     "cervix": "cervix",
     "desire": "desire",
     "mood": "mood",
-    "mucus": "cervical mucus",
+    "mucus": "mucus",
     "note": "note",
-    "pain": "pain",
-    "sex": "sex",
-    "temperature": "temperature"
+    "pain": "ouch",
+    "sex": "sexy time",
+    "temperature": "temp"
   }
 }

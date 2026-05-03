@@ -29,8 +29,7 @@ MenuItem.propTypes = {
 
 const text = {
   fontFamily: Fonts.bold,
-  fontSize: Sizes.small,
-  textTransform: 'uppercase',
+  fontSize: Sizes.footnote,
 }
 
 const styles = StyleSheet.create({
@@ -43,7 +42,7 @@ const styles = StyleSheet.create({
     ...text,
   },
   menuTextActive: {
-    color: Colors.orange,
+    color: Colors.purple,
     ...text,
   },
 })

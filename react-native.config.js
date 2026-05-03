@@ -1,6 +1,9 @@
 module.exports = {
-  // config for a library is scoped under "dependency" key
+  project: {
+    ios: {},
+  },
+  assets: ['assets/fonts'],
   dependency: {
-    assets: ['assets/fonts'], // stays the same
+    assets: ['assets/fonts'],
   },
 }

@@ -20,7 +20,7 @@ export default {
     justifyContent: 'center',
   },
   pageContainer: {
-    backgroundColor: Colors.turquoiseLight,
+    backgroundColor: '#FFFFFF',
     flex: 1,
   },
   rowContainer: {

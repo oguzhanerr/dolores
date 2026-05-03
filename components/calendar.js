@@ -5,9 +5,11 @@ import { CalendarList } from 'react-native-calendars'
 
 import { getBleedingDaysSortedByDate } from '../db'
 import cycleModule from '../lib/cycle'
+import { getCycleLengthStats } from '../lib/cycle-length'
 import {
   calendarTheme,
   predictionToCalFormat,
+  predictedFertileToCalFormat,
   toCalFormat,
   todayToCalFormat,
 } from './helpers/calendar'
@@ -15,7 +17,12 @@ import { mergeDeep } from '../common/object'
 
 const CalendarView = ({ setDate, navigate }) => {
   const bleedingDays = getBleedingDaysSortedByDate()
-  const predictedMenses = cycleModule().getPredictedMenses()
+  const { getPredictedMenses, getAllCycleLengths } = cycleModule()
+  const predictedMenses = getPredictedMenses()
+  const cycleLengths = getAllCycleLengths()
+  const avgCycleLength = cycleLengths.length > 0
+    ? Math.round(getCycleLengthStats(cycleLengths).mean)
+    : null
 
   const passDateToDayView = ({ dateString }) => {
     setDate(dateString)
@@ -26,6 +33,7 @@ const CalendarView = ({ setDate, navigate }) => {
     {
       ...todayToCalFormat(),
       ...toCalFormat(bleedingDays),
+      ...predictedFertileToCalFormat(predictedMenses, avgCycleLength),
     },
     predictionToCalFormat(predictedMenses)
   )

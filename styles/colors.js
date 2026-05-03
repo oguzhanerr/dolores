@@ -10,7 +10,7 @@ const shadesOfViolet = ['#c4abce', '#8a579d', violet] // light to dark
 const pink = '#FF2D7A'
 const shadesOfPink = ['#ffb3d1', '#ff70aa', pink] // light to dark
 const lightGreen = '#bccd67'
-const orange = '#bc6642'
+const orange = '#C084FC'
 const mint = '#6ca299'
 const turquoiseDark = '#00C6D4'
 
@@ -19,12 +19,12 @@ export default {
   grey: '#888',
   greyLight: '#CCC',
   greyVeryLight: '#F4F4F4',
-  orange: '#F38337',
+  orange: '#C084FC',
   purple: '#FF2D7A',
   purpleLight: '#ff70aa',
   turquoiseDark: turquoiseDark,
   turquoise: '#b3f0f4',
-  turquoiseLight: '#e0fafb',
+  turquoiseLight: '#FFFFFF',
   iconColors: {
     bleeding: {
       color: red,

@@ -296,7 +296,7 @@ PODS:
   - RealmJS (10.24.0):
     - GCDWebServer
     - React
-  - RNCAsyncStorage (1.18.2):
+  - RNCAsyncStorage (2.2.0):
     - React-Core
   - RNCPushNotificationIOS (1.11.0):
     - React-Core
@@ -307,6 +307,8 @@ PODS:
   - RNPermissions (3.10.1):
     - React-Core
   - RNShare (7.9.1):
+    - React-Core
+  - RNSVG (13.14.0):
     - React-Core
   - RNVectorIcons (9.2.0):
     - React-Core
@@ -356,6 +358,7 @@ DEPENDENCIES:
   - RNFS (from `../node_modules/react-native-fs`)
   - RNPermissions (from `../node_modules/react-native-permissions`)
   - RNShare (from `../node_modules/react-native-share`)
+  - RNSVG (from `../node_modules/react-native-svg`)
   - RNVectorIcons (from `../node_modules/react-native-vector-icons`)
   - Yoga (from `../node_modules/react-native/ReactCommon/yoga`)
 
@@ -446,6 +449,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native-permissions"
   RNShare:
     :path: "../node_modules/react-native-share"
+  RNSVG:
+    :path: "../node_modules/react-native-svg"
   RNVectorIcons:
     :path: "../node_modules/react-native-vector-icons"
   Yoga:
@@ -459,21 +464,21 @@ SPEC CHECKSUMS:
   fmt: ff9d55029c625d3757ed641535fd4a75fedc7ce9
   GCDWebServer: 2c156a56c8226e2d5c0c3f208a3621ccffbe3ce4
   glog: 476ee3e89abb49e07f822b48323c51c57124b572
-  RCT-Folly: 4d8508a426467c48885f1151029bc15fa5d7b3b8
+  RCT-Folly: 98c12368076b400dc54d2cedb1a4574deee64356
   RCTRequired: 0f06b6068f530932d10e1a01a5352fad4eaacb74
   RCTTypeSafety: b0ee81f10ef1b7d977605a2b266823dabd565e65
   React: 3becd12bd51ea8a43bdde7e09d0f40fba7820e03
   React-callinvoker: 11abfff50e6bf7a55b3a90b4dc2187f71f224593
   React-Codegen: f8946ce0768fb8e92e092e30944489c4b2955b2d
-  React-Core: 203cdb6ee2657b198d97d41031c249161060e6ca
+  React-Core: ba6db3a3ab2447674c4a888a31459240693ed94e
   React-CoreModules: 6eb0c06a4a223fde2cb6a8d0f44f58b67e808942
-  React-cxxreact: afb0c6c07d19adbd850747fedeac20c6832d40b9
-  React-jsi: 14d37a6db2af2c1a49f6f5c2e4ee667c364ae45c
-  React-jsiexecutor: 45c0496ca8cef6b02d9fa0274c25cf458fe91a56
+  React-cxxreact: f66d3d2921d2f3a30bd3e45c75b1ca4e70680fc5
+  React-jsi: 1219cf42778ebf3c5825bf271fa31607976d0d67
+  React-jsiexecutor: 6547ddb57b140f21bf442d22fa32e3afc961daa9
   React-jsinspector: eb202e43b3879aba9a14f3f65788aec85d4e1ea9
-  React-logger: 98f663b292a60967ebbc6d803ae96c1381183b6d
-  react-native-document-picker: 69ca2094d8780cfc1e7e613894d15290fdc54bba
-  react-native-simple-toast: 8ee5d23f0b92b935ab7434cdb65159ce12dfb4b7
+  React-logger: cd36509e03584be6593f6df642c68453057f198f
+  react-native-document-picker: cfaa9c05a4b633c60397e5e9f8170a5cbf91d05b
+  react-native-simple-toast: 59d8b58998dac9f063b46d95f9fd7fd7caab6101
   React-perflogger: 0458a87ea9a7342079e7a31b0d32b3734fb8415f
   React-RCTActionSheet: 22538001ea2926dea001111dd2846c13a0730bc9
   React-RCTAnimation: 732ce66878d4aa151d56a0d142b1105aa12fd313
@@ -485,19 +490,20 @@ SPEC CHECKSUMS:
   React-RCTText: bbd275ee287730c5acbab1aadc0db39c25c5c64e
   React-RCTVibration: 9819a3bf6230e4b2a99877c21268b0b2416157a1
   React-runtimeexecutor: b1f1995089b90696dbc2a7ffe0059a80db5c8eb1
-  ReactCommon: 149e2c0acab9bac61378da0db5b2880a1b5ff59b
-  ReactNativeART: 78edc68dd4a1e675338cd0cd113319cf3a65f2ab
-  RealmJS: 2e45ca6ed4c3732be369219b41816e890ce51024
-  RNCAsyncStorage: ddc4ee162bfd41b0d2c68bf2d95acd81dd7f1f93
-  RNCPushNotificationIOS: 64218f3c776c03d7408284a819b2abfda1834bc8
-  RNDateTimePicker: 3942382593f104af226ad9c56e16166960c7ae30
-  RNFS: 4ac0f0ea233904cb798630b3c077808c06931688
-  RNPermissions: 4e3714e18afe7141d000beae3755e5b5fb2f5e05
-  RNShare: a5dc3b9c53ddc73e155b8cd9a94c70c91913c43c
-  RNVectorIcons: fcc2f6cb32f5735b586e66d14103a74ce6ad61f8
+  ReactCommon: 1bf47544e1c9fd0927b374aead9527441b550c2d
+  ReactNativeART: b0ebceda8689ce026fff56b2f820664029480a4e
+  RealmJS: a59fb8c60fa0a9e926c50323776b2571e93f7209
+  RNCAsyncStorage: b44e8a4e798c3e1f56bffccd0f591f674fb9198f
+  RNCPushNotificationIOS: 6c4ca3388c7434e4a662b92e4dfeeee858e6f440
+  RNDateTimePicker: a3d13ed62d7d781dfe0ebc79d04340a4e6350e2b
+  RNFS: 89de7d7f4c0f6bafa05343c578f61118c8282ed8
+  RNPermissions: bd0d9ca7969ff7b999aa605ee2e5919c12522bfe
+  RNShare: 06d69a0de7cc111302172cd8bd6d228462a6bbc1
+  RNSVG: 4cab00c621b328a4a2fedaaedc15d8822216723e
+  RNVectorIcons: 5784330be9dddb5474e8b378d5f6947996c84e55
   Toast: 91b396c56ee72a5790816f40d3a94dd357abc196
   Yoga: c4d61225a466f250c35c1ee78d2d0b3d41fe661c
 
-PODFILE CHECKSUM: 591c58dafc891dd6c167d0577a12a4c49d74b018
+PODFILE CHECKSUM: d4731b09e7cfbef27215c10e7b3d7c9f560bca34
 
-COCOAPODS: 1.14.3
+COCOAPODS: 1.16.2

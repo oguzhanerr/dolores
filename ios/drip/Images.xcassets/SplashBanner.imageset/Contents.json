@@ -1,17 +1,17 @@
 {
   "images" : [
     {
-      "filename" : "drip-launch-1228_x_600-1.png",
+      "filename" : "dolphin-splash.png",
       "idiom" : "universal",
       "scale" : "1x"
     },
     {
-      "filename" : "drip-launch-1843_x_900.png",
+      "filename" : "dolphin-splash.png",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
-      "filename" : "drip-launch-1228_x_600.png",
+      "filename" : "dolphin-splash.png",
       "idiom" : "universal",
       "scale" : "3x"
     }

@@ -5,8 +5,8 @@ import Colors from './colors'
 import Spacing from './spacing'
 
 export const fonts = {
-  main: Platform.OS === 'ios' ? 'Jost-Book' : 'Jost-400-Book',
-  bold : Platform.OS === 'ios' ? 'Jost-Bold' : 'Jost-700-Bold',
+  main: 'Comic Sans MS',
+  bold: 'ComicSansMS-Bold',
 }
 
 export const sizes = {

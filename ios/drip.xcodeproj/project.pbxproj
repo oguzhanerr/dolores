@@ -12,6 +12,14 @@
 		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		2D8D7BC82FA7963C00D91891 /* ComicSansMS.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D7BC62FA7963C00D91891 /* ComicSansMS.ttf */; };
+		2D8D7BC92FA7963C00D91891 /* ComicSansMS-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D7BC72FA7963C00D91891 /* ComicSansMS-Bold.ttf */; };
+		2D8D7BCA2FA7963C00D91891 /* ComicSansMS.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D7BC62FA7963C00D91891 /* ComicSansMS.ttf */; };
+		2D8D7BCB2FA7963C00D91891 /* ComicSansMS-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D7BC72FA7963C00D91891 /* ComicSansMS-Bold.ttf */; };
+		2D8D7BCD2FA7988E00D91891 /* Typefesse.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D7BCC2FA7988E00D91891 /* Typefesse.otf */; };
+		2D8D7BCE2FA7988E00D91891 /* Typefesse.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D7BCC2FA7988E00D91891 /* Typefesse.otf */; };
+		2D8D7BD02FA7993300D91891 /* TypefessePleine.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D7BCF2FA7993300D91891 /* TypefessePleine.otf */; };
+		2D8D7BD12FA7993300D91891 /* TypefessePleine.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D7BCF2FA7993300D91891 /* TypefessePleine.otf */; };
 		540918B325AB726000086AE1 /* OpenSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 540918A325AB725F00086AE1 /* OpenSans-Light.ttf */; };
 		540918B725AB726000086AE1 /* Jost-700-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 540918A425AB725F00086AE1 /* Jost-700-Bold.otf */; };
 		540918BB25AB726000086AE1 /* Menu.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 540918A525AB725F00086AE1 /* Menu.ttf */; };
@@ -65,6 +73,10 @@
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = drip/main.m; sourceTree = "<group>"; };
 		19F6CBCC0A4E27FBF8BF4A61 /* libPods-drip-dripTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-drip-dripTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2D16E6891FA4F8E400B85C8A /* libReact.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libReact.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D8D7BC62FA7963C00D91891 /* ComicSansMS.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = ComicSansMS.ttf; sourceTree = "<group>"; };
+		2D8D7BC72FA7963C00D91891 /* ComicSansMS-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ComicSansMS-Bold.ttf"; sourceTree = "<group>"; };
+		2D8D7BCC2FA7988E00D91891 /* Typefesse.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Typefesse.otf; sourceTree = "<group>"; };
+		2D8D7BCF2FA7993300D91891 /* TypefessePleine.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = TypefessePleine.otf; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-drip.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-drip.debug.xcconfig"; path = "Target Support Files/Pods-drip/Pods-drip.debug.xcconfig"; sourceTree = "<group>"; };
 		540918A325AB725F00086AE1 /* OpenSans-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "OpenSans-Light.ttf"; path = "../../assets/fonts/OpenSans-Light.ttf"; sourceTree = "<group>"; };
 		540918A425AB725F00086AE1 /* Jost-700-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Jost-700-Bold.otf"; path = "../../assets/fonts/Jost-700-Bold.otf"; sourceTree = "<group>"; };
@@ -225,6 +237,10 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				2D8D7BCF2FA7993300D91891 /* TypefessePleine.otf */,
+				2D8D7BCC2FA7988E00D91891 /* Typefesse.otf */,
+				2D8D7BC62FA7963C00D91891 /* ComicSansMS.ttf */,
+				2D8D7BC72FA7963C00D91891 /* ComicSansMS-Bold.ttf */,
 				13B07FAE1A68108700A75B9A /* drip */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				00E356EF1AD99517003FC87E /* dripTests */,
@@ -354,9 +370,13 @@
 				5472A45E25BB7C43005E81DE /* Entypo.ttf in Resources */,
 				5472A45925BB7807005E81DE /* OpenSans-LightItalic.ttf in Resources */,
 				540918BF25AB726000086AE1 /* drip-home-icons.ttf in Resources */,
+				2D8D7BCE2FA7988E00D91891 /* Typefesse.otf in Resources */,
+				2D8D7BC82FA7963C00D91891 /* ComicSansMS.ttf in Resources */,
+				2D8D7BC92FA7963C00D91891 /* ComicSansMS-Bold.ttf in Resources */,
 				540918B725AB726000086AE1 /* Jost-700-Bold.otf in Resources */,
 				54DFE73B25D94D6E0025C3FC /* swipe.png in Resources */,
 				5472A45B25BB7807005E81DE /* drip-icon-font.ttf in Resources */,
+				2D8D7BD02FA7993300D91891 /* TypefessePleine.otf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -368,12 +388,16 @@
 				5472A45425BB7807005E81DE /* Menu.ttf in Resources */,
 				5472A45A25BB7807005E81DE /* drip-icon-font.ttf in Resources */,
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				2D8D7BD12FA7993300D91891 /* TypefessePleine.otf in Resources */,
 				5472A45825BB7807005E81DE /* OpenSans-LightItalic.ttf in Resources */,
+				2D8D7BCA2FA7963C00D91891 /* ComicSansMS.ttf in Resources */,
+				2D8D7BCB2FA7963C00D91891 /* ComicSansMS-Bold.ttf in Resources */,
 				5472A45625BB7807005E81DE /* OpenSans-SemiBold.ttf in Resources */,
 				5472A45025BB7807005E81DE /* Jost-400-Book.otf in Resources */,
 				54DFE73D25D94DED0025C3FC /* cycle-icon.png in Resources */,
 				54DFE73A25D94D6E0025C3FC /* swipe.png in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				2D8D7BCD2FA7988E00D91891 /* Typefesse.otf in Resources */,
 				5472A44A25BB7806005E81DE /* drip-home-icons.ttf in Resources */,
 				5472A45225BB7807005E81DE /* Jost-700-Bold.otf in Resources */,
 				5472A44E25BB7807005E81DE /* Prompt-ExtraLight.ttf in Resources */,

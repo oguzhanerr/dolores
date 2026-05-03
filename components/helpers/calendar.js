@@ -1,7 +1,16 @@
 import { LocalDate } from '@js-joda/core'
+import { LocaleConfig } from 'react-native-calendars'
 
 import { Colors, Fonts, Sizes } from '../../styles'
 import { periodPredictionObservable } from '../../local-storage'
+
+LocaleConfig.locales['en'] = {
+  monthNames: ['January','February','March','April','May','June','July','August','September','October','November','December'],
+  monthNamesShort: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+  dayNames: ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
+  dayNamesShort: ['Su','Mo','Tu','We','Th','Fr','Sa'],
+}
+LocaleConfig.defaultLocale = 'en'
 
 const { shades } = Colors.iconColors.bleeding
 
@@ -52,6 +61,36 @@ export const predictionToCalFormat = (predictedDays) => {
   }, {})
 }
 
+const FERTILE_WINDOW_DAYS_BEFORE_OVULATION = 5
+
+export const predictedFertileToCalFormat = (predictedMenses, avgCycleLength) => {
+  if (!predictedMenses.length || !avgCycleLength) return {}
+  const ovulationDay = avgCycleLength - 14
+  const fertileStartOffset = ovulationDay - FERTILE_WINDOW_DAYS_BEFORE_OVULATION - 1
+  const fertileEndOffset = ovulationDay
+
+  const result = {}
+  predictedMenses.forEach((setOfDays) => {
+    // use the middle (most likely) date as the cycle start anchor
+    const middleIndex = Math.floor(setOfDays.length / 2)
+    const cycleStart = LocalDate.parse(setOfDays[middleIndex])
+    for (let offset = fertileStartOffset; offset < fertileEndOffset; offset++) {
+      const dateStr = cycleStart.plusDays(offset).toString()
+      result[dateStr] = {
+        customStyles: {
+          container: {
+            backgroundColor: Colors.turquoiseDark,
+          },
+          text: {
+            color: 'white',
+          },
+        },
+      }
+    }
+  })
+  return result
+}
+
 export const todayToCalFormat = () => {
   const todayDateString = LocalDate.now().toString()
   return {
@@ -72,7 +111,7 @@ const styles = {
 }
 
 export const calendarTheme = {
-  calendarBackground: Colors.turquoiseLight,
+  calendarBackground: '#FFFFFF',
   dayTextColor: Colors.greyDark,
   monthTextColor: Colors.purple,
   textDayFontFamily: Fonts.main,

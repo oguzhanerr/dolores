@@ -79,6 +79,13 @@ const ArmMuscle = ({ level }) => {
 // All drawn in a 100×100 viewBox.
 // The shaft + glans shape is the same anatomy, just oriented differently.
 
+const DARK_RED = '#8D2112'
+const ORANGE = '#F09659'
+const BLUE = '#90AEC7'
+const MOM_BLUE = '#6D8EA3'
+const SAGE = '#A4AA83'
+const YELLOW = '#FADE70'
+
 const STROKE = '#00000040'
 const STROKE_W = 3
 
@@ -212,59 +219,80 @@ const PHASE_ZONE = {
   lateLuteal:  'itIsWhatItIs',   // energy dropping, surviving
 }
 
+// Block rectangles measured from assets/mood-meter.png, as percentages of the
+// meter box. "It is what it is" is an L: a band that turns the corner and runs
+// down as an arm, which is what makes the tiling irregular.
+const ZONES = {
+  fuckItWeBall:  { left: '0%', top: '0%', width: '50%', height: '32.5%' },
+  band:          { left: '0%', top: '32.5%', width: '67.5%', height: '17.5%' },
+  arm:           { left: '50%', top: '32.5%', width: '17.5%', height: '67.5%' },
+  itsSoOver:     { left: '0%', top: '50%', width: '50%', height: '50%' },
+  wereBack:      { left: '50%', top: '0%', width: '50%', height: '100%' },
+  momWouldBeSad: { left: '0%', top: '86%', width: '21%', height: '14%' },
+  lfg:           { left: '79%', top: '0%', width: '21%', height: '15%' },
+}
+
+const Block = ({ zone, color, active, children }) => (
+  <View style={[styles.block, ZONES[zone], color && { backgroundColor: color }]}>
+    {children}
+    {active && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
+  </View>
+)
+
+Block.propTypes = {
+  zone: PropTypes.string,
+  color: PropTypes.string,
+  active: PropTypes.bool,
+  children: PropTypes.node,
+}
+
 const MoodMeter = ({ phase }) => {
   const zone = PHASE_ZONE[phase]
-  const active = (z) => zone === z
+  const on = (z) => zone === z
+  const orangeOn = on('itIsWhatItIs')
 
   return (
     <View>
       <View style={styles.meterRow}>
-        {/* Y axis */}
         <View style={styles.yAxis}>
           <AppText style={styles.axisLabel}>HIGH{'\n'}ENERGY</AppText>
           <AxisArrow length={100} vertical />
           <AppText style={styles.axisLabel}>LOW{'\n'}ENERGY</AppText>
         </View>
 
-        {/* Meter grid + x axis stacked */}
         <View>
           <View style={styles.meter}>
-
-            {/* Left column */}
-            <View style={styles.meterLeft}>
-              <View style={[styles.meterBlock, { flex: 42, backgroundColor: '#8D2112' }]}>
-                <AppText style={styles.meterText}>Fuck it{'\n'}we ball</AppText>
-                {active('fuckItWeBall') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
-              </View>
-              <View style={[styles.meterBlock, { flex: 24, backgroundColor: '#F09659' }]}>
-                <AppText style={styles.meterText}>It is what{'\n'}it is</AppText>
-                {active('itIsWhatItIs') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
-              </View>
-              <View style={[styles.meterBlock, { flex: 34, backgroundColor: '#90AEC7' }]}>
-                <AppText style={styles.meterText}>{"It's so"}{'\n'}over</AppText>
-                <View style={styles.momCorner}>
-                  <AppText style={styles.momText}>Mom would{'\n'}be sad</AppText>
-                  {active('momWouldBeSad') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
-                </View>
-                {active('itsSoOver') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
-              </View>
-            </View>
-
-            {/* Right column */}
-            <View style={styles.meterRight}>
-              <View style={styles.lfgCorner}>
-                <AppText style={styles.lfgText}>LETS FUCKING{'\n'}GOOOOOOOO</AppText>
-                {active('lfg') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
-              </View>
-              {active('wereBack') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
+            {/* sage first, the orange arm is drawn over its left edge */}
+            <Block zone="wereBack" color={SAGE} active={on('wereBack')}>
               <View style={styles.diagonalWrapper}>
                 <AppText style={styles.diagonalText}>we are so fucking back</AppText>
               </View>
-            </View>
+            </Block>
 
+            <Block zone="arm" color={ORANGE} active={orangeOn}>
+              <AppText style={[styles.meterText, styles.armText]}>it is</AppText>
+            </Block>
+            <Block zone="band" color={ORANGE} active={orangeOn}>
+              <AppText style={styles.meterText}>It is what</AppText>
+            </Block>
+
+            <Block zone="fuckItWeBall" color={DARK_RED} active={on('fuckItWeBall')}>
+              <AppText style={styles.meterText}>Fuck it{'\n'}we ball</AppText>
+            </Block>
+
+            <Block zone="itsSoOver" color={BLUE} active={on('itsSoOver')}>
+              <AppText style={styles.meterText}>{"It's so"}{'\n'}over</AppText>
+            </Block>
+
+            <Block zone="momWouldBeSad" color={MOM_BLUE} active={on('momWouldBeSad')}>
+              <AppText style={styles.momText}>Mom would{'\n'}be sad</AppText>
+            </Block>
+
+            <Block zone="lfg" color={YELLOW} active={on('lfg')}>
+              <AppText style={styles.lfgText}>LETS FUCKING{'\n'}GOOOOOOOO</AppText>
+            </Block>
           </View>
 
-          {/* X axis below meter */}
           <View style={styles.xAxis}>
             <AppText style={styles.axisLabel}>UNPLEASANT</AppText>
             <AxisArrow length={90} vertical={false} />
@@ -387,68 +415,49 @@ const styles = StyleSheet.create({
   meter: {
     width: METER_W,
     height: METER_H,
-    flexDirection: 'row',
     borderRadius: 8,
     overflow: 'hidden',
   },
-  meterLeft: {
-    flex: 58,
-    flexDirection: 'column',
-  },
-  meterRight: {
-    flex: 42,
-    backgroundColor: '#A4AA83',
+  block: {
+    position: 'absolute',
     alignItems: 'center',
     justifyContent: 'center',
     overflow: 'hidden',
-  },
-  meterBlock: {
-    width: '100%',
-    justifyContent: 'center',
-    alignItems: 'center',
-    padding: 6,
+    padding: 2,
   },
   meterText: {
     color: 'black',
     fontWeight: 'bold',
-    fontSize: 13,
+    fontSize: 12,
     textAlign: 'center',
-    lineHeight: 17,
+    lineHeight: 15,
   },
-  momCorner: {
-    position: 'absolute',
-    bottom: 0,
-    left: 0,
-    backgroundColor: '#6D8EA3',
-    padding: 4,
+  armText: {
+    fontSize: 11,
+    transform: [{ rotate: '90deg' }],
   },
   momText: {
     color: 'white',
-    fontSize: 7,
+    fontSize: 4.5,
     fontWeight: 'bold',
     textAlign: 'center',
-    lineHeight: 10,
-  },
-  lfgCorner: {
-    position: 'absolute',
-    top: 0,
-    right: 0,
-    backgroundColor: '#FADE70',
-    padding: 5,
+    lineHeight: 6,
   },
   lfgText: {
-    fontSize: 7,
+    fontSize: 4.5,
     fontWeight: 'bold',
     textAlign: 'center',
-    lineHeight: 10,
+    lineHeight: 6,
   },
   diagonalWrapper: {
+    // the orange arm overlaps the left of this block, so sit clear of it
+    marginLeft: 30,
     transform: [{ rotate: '-45deg' }],
   },
   diagonalText: {
     color: 'black',
     fontWeight: 'bold',
-    fontSize: 13,
+    fontSize: 12,
     textAlign: 'center',
   },
   activeOverlay: {

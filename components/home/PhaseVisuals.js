@@ -197,7 +197,8 @@ const Desire = ({ level }) => {
   )
 }
 
-// ─── Mood: faithful recreation of the meme mood meter ────────────────────────
+// ─── Mood: recreation of the meme mood meter ─────────────────────────────────
+// Block colours sampled directly from assets/mood-meter.png.
 // Irregular layout: left column has 3 rows, right column spans full height.
 // An animated dot shows where the current phase sits.
 
@@ -231,15 +232,15 @@ const MoodMeter = ({ phase }) => {
 
             {/* Left column */}
             <View style={styles.meterLeft}>
-              <View style={[styles.meterBlock, { flex: 42, backgroundColor: '#8B2020' }]}>
+              <View style={[styles.meterBlock, { flex: 42, backgroundColor: '#8D2112' }]}>
                 <AppText style={styles.meterText}>Fuck it{'\n'}we ball</AppText>
                 {active('fuckItWeBall') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
               </View>
-              <View style={[styles.meterBlock, { flex: 24, backgroundColor: '#D4804A' }]}>
+              <View style={[styles.meterBlock, { flex: 24, backgroundColor: '#F09659' }]}>
                 <AppText style={styles.meterText}>It is what{'\n'}it is</AppText>
                 {active('itIsWhatItIs') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
               </View>
-              <View style={[styles.meterBlock, { flex: 34, backgroundColor: '#7B9BB5' }]}>
+              <View style={[styles.meterBlock, { flex: 34, backgroundColor: '#90AEC7' }]}>
                 <AppText style={styles.meterText}>{"It's so"}{'\n'}over</AppText>
                 <View style={styles.momCorner}>
                   <AppText style={styles.momText}>Mom would{'\n'}be sad</AppText>
@@ -396,7 +397,7 @@ const styles = StyleSheet.create({
   },
   meterRight: {
     flex: 42,
-    backgroundColor: '#6B7F5E',
+    backgroundColor: '#A4AA83',
     alignItems: 'center',
     justifyContent: 'center',
     overflow: 'hidden',
@@ -418,7 +419,7 @@ const styles = StyleSheet.create({
     position: 'absolute',
     bottom: 0,
     left: 0,
-    backgroundColor: '#8899AA',
+    backgroundColor: '#6D8EA3',
     padding: 4,
   },
   momText: {
@@ -432,7 +433,7 @@ const styles = StyleSheet.create({
     position: 'absolute',
     top: 0,
     right: 0,
-    backgroundColor: '#E8D44D',
+    backgroundColor: '#FADE70',
     padding: 5,
   },
   lfgText: {

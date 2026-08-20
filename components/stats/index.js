@@ -1,4 +1,5 @@
 import React from 'react'
+import PropTypes from 'prop-types'
 import { SafeAreaView, ScrollView, View } from 'react-native'
 import { ScaledSheet } from 'react-native-size-matters'
 import { useTranslation } from 'react-i18next'
@@ -46,6 +47,14 @@ const TableRow = ({ item }) => {
       </View>
     </View>
   )
+}
+
+TableRow.propTypes = {
+  item: PropTypes.shape({
+    date: PropTypes.string,
+    cycleLength: PropTypes.number,
+    bleedingLength: PropTypes.number,
+  }),
 }
 
 const Stats = () => {

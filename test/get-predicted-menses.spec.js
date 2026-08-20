@@ -174,10 +174,11 @@ describe('getPredictedMenses', () => {
         minCyclesForPrediction: 1,
       })
       const result = getPredictedMenses()
+      // +/-2 days around the predicted start, see periodStartVariation
       const expectedResult = [
-        ['2018-09-01', '2018-09-02', '2018-09-03'],
-        ['2018-10-02', '2018-10-03', '2018-10-04'],
-        ['2018-11-02', '2018-11-03', '2018-11-04'],
+        ['2018-08-31', '2018-09-01', '2018-09-02', '2018-09-03', '2018-09-04'],
+        ['2018-10-01', '2018-10-02', '2018-10-03', '2018-10-04', '2018-10-05'],
+        ['2018-11-01', '2018-11-02', '2018-11-03', '2018-11-04', '2018-11-05'],
       ]
       expect(result).toEqual(expectedResult)
     })
@@ -207,10 +208,11 @@ describe('getPredictedMenses', () => {
         cycleStartsSortedByDate: cycleDaysSortedByDate,
       })
       const result = getPredictedMenses()
+      // +/-2 days: the deviation-based narrowing to +/-1 was removed
       const expectedResult = [
-        ['2018-08-14', '2018-08-15', '2018-08-16'],
-        ['2018-08-28', '2018-08-29', '2018-08-30'],
-        ['2018-09-11', '2018-09-12', '2018-09-13'],
+        ['2018-08-13', '2018-08-14', '2018-08-15', '2018-08-16', '2018-08-17'],
+        ['2018-08-27', '2018-08-28', '2018-08-29', '2018-08-30', '2018-08-31'],
+        ['2018-09-10', '2018-09-11', '2018-09-12', '2018-09-13', '2018-09-14'],
       ]
       expect(result).toEqual(expectedResult)
     })

@@ -14,9 +14,11 @@ const Header = ({ isStatic, navigate }) => {
         <Logo />
       ) : (
         <>
-          <TouchableOpacity onPress={() => navigate('Home')}>
-            <Logo />
-          </TouchableOpacity>
+          <View style={styles.logoWrapper}>
+            <TouchableOpacity onPress={() => navigate('Home')}>
+              <Logo />
+            </TouchableOpacity>
+          </View>
           <HamburgerMenu navigate={navigate} />
         </>
       )}
@@ -38,6 +40,10 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.purple,
     padding: Sizes.base,
     ...Containers.rowContainer,
+  },
+  logoWrapper: {
+    flex: 1,
+    alignItems: 'center',
   },
 })
 

@@ -4,7 +4,6 @@ import { StyleSheet, View, TouchableOpacity } from 'react-native'
 import { scale } from 'react-native-size-matters'
 
 import AppText from '../common/app-text'
-import DripIcon from '../../assets/drip-icons'
 import SymptomEditView from './symptom-edit-view'
 
 import { isDateInFuture } from '../helpers/cycle-day'
@@ -25,8 +24,16 @@ const SymptomBox = ({
   const isSymptomDisabled = isDateInFuture(date) && symptom !== 'note'
   const isExcluded = symptomData !== null ? symptomData.exclude : false
 
-  const iconColor = isSymptomDisabled ? Colors.greyLight : Colors.grey
   const iconName = `drip-icon-${symptom}`
+  const symptomEmojis = {
+    bleeding: '🩸',
+    sex: '💅',
+    desire: '🔥',
+    pain: '😬',
+    mood: '✨',
+    note: '📝',
+  }
+  const symptomEmoji = symptomEmojis[symptom] || '🌸'
   const symptomNameStyle = [
     styles.symptomName,
     isSymptomDisabled && styles.symptomNameDisabled,
@@ -55,12 +62,9 @@ const SymptomBox = ({
         style={styles.container}
         testID={iconName}
       >
-        <DripIcon
-          color={iconColor}
-          isActive={!isSymptomDisabled}
-          name={iconName}
-          size={Sizes.icon}
-        />
+        <AppText style={[styles.emoji, isSymptomDisabled && styles.emojiDisabled]}>
+          {symptomEmoji}
+        </AppText>
         <View style={styles.textContainer}>
           <AppText style={symptomNameStyle}>{t(symptom)}</AppText>
           {symptomDataToDisplay ? (
@@ -123,6 +127,13 @@ const styles = StyleSheet.create({
   },
   textExcluded: {
     color: Colors.grey,
+  },
+  emoji: {
+    fontSize: Sizes.icon,
+    lineHeight: Sizes.icon + 12,
+  },
+  emojiDisabled: {
+    opacity: 0.3,
   },
 })
 

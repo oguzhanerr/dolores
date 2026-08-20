@@ -66,6 +66,9 @@
       <string>OpenSans-LightItalic.ttf</string>
       <string>Jost-400-Book.otf</string>
       <string>Jost-700-Bold.otf</string>
+      <string>ComicSansMS.ttf</string>
+      <string>ComicSansMS-Bold.ttf</string>
+      <string>TypefessePleine.otf</string>
       <string>Menu.ttf</string>
     </array>
     <key>UIBackgroundModes</key>

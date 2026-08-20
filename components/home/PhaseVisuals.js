@@ -235,7 +235,12 @@ const ZONES = {
 const Block = ({ zone, color, active, children }) => (
   <View style={[styles.block, ZONES[zone], color && { backgroundColor: color }]}>
     {children}
-    {active && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
+    {active && (
+      <View
+        testID={`zone-active-${zone}`}
+        style={[StyleSheet.absoluteFill, styles.activeOverlay]}
+      />
+    )}
   </View>
 )
 

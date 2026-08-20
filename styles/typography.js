@@ -1,4 +1,3 @@
-import { Platform } from 'react-native'
 import { scale } from 'react-native-size-matters'
 
 import Colors from './colors'
@@ -7,6 +6,8 @@ import Spacing from './spacing'
 export const fonts = {
   main: 'Comic Sans MS',
   bold: 'ComicSansMS-Bold',
+  // PostScript name, not the full name 'Typefesse Pleine' (iOS silently falls back)
+  display: 'Typefesse-Pleine',
 }
 
 export const sizes = {

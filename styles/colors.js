@@ -15,6 +15,7 @@ const mint = '#6ca299'
 const turquoiseDark = '#00C6D4'
 
 export default {
+  white: '#FFFFFF',
   greyDark: '#555',
   grey: '#888',
   greyLight: '#CCC',

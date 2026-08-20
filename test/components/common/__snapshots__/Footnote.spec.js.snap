@@ -16,11 +16,11 @@ exports[`Footnote component when children are present, renders them 1`] = `
       [
         {
           "color": "#555",
-          "fontFamily": "Jost-Book",
+          "fontFamily": "Comic Sans MS",
           "fontSize": 34.285714285714285,
         },
         {
-          "color": "#F38337",
+          "color": "#C084FC",
         },
       ]
     }
@@ -37,7 +37,7 @@ exports[`Footnote component when children are present, renders them 1`] = `
       [
         {
           "color": "#555",
-          "fontFamily": "Jost-Book",
+          "fontFamily": "Comic Sans MS",
           "fontSize": 34.285714285714285,
         },
         {

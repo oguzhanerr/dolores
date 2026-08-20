@@ -4,6 +4,7 @@ import PropTypes from 'prop-types'
 import AppText from './common/app-text'
 import Button from './common/button'
 import PhaseVisuals from './home/PhaseVisuals'
+import PhaseTip from './home/PhaseTip'
 
 import cycleModule from '../lib/cycle'
 import { getCycleLengthStats } from '../lib/cycle-length'
@@ -22,13 +23,18 @@ function getPhase(cycleDayNumber, cycleLengths) {
     cycleLengths.length > 0
       ? Math.round(getCycleLengthStats(cycleLengths).mean)
       : DEFAULT_CYCLE_LENGTH
-  const ovulation = avgLength - 14
+  const ovulationDay = Math.max(5, avgLength - 14)
+  const menstrualEnd = 5
+  // On short cycles ovulationDay lands inside the bleed days, which used to
+  // make the follicular branch unreachable. Keep at least one follicular day.
+  const ovulationStart = Math.max(menstrualEnd + 2, ovulationDay - 1)
+  const ovulationEnd = ovulationStart + 3
 
   if (cycleDayNumber <= 2) return 'menstrualPeak'
-  if (cycleDayNumber <= 5) return 'menstrual'
-  if (cycleDayNumber < ovulation - 1) return 'follicular'
-  if (cycleDayNumber <= ovulation + 2) return 'ovulation'
-  if (cycleDayNumber <= ovulation + 8) return 'earlyLuteal'
+  if (cycleDayNumber <= menstrualEnd) return 'menstrual'
+  if (cycleDayNumber < ovulationStart) return 'follicular'
+  if (cycleDayNumber <= ovulationEnd) return 'ovulation'
+  if (cycleDayNumber <= ovulationEnd + 6) return 'earlyLuteal'
   return 'lateLuteal'
 }
 
@@ -49,7 +55,9 @@ function getFertileWindowText(cycleDayNumber, cycleLengths) {
     return `Fertile window! Eyes open, ${nick} 👀`
   }
   if (cycleDayNumber < fertileStart) {
-    return `Fertile window in ~${fertileStart - cycleDayNumber} days, ${nick} 🐬`
+    const daysAway = fertileStart - cycleDayNumber
+    const dayWord = daysAway === 1 ? 'day' : 'days'
+    return `Fertile window in ~${daysAway} ${dayWord}, ${nick} 🐬`
   }
   return `Safe zone! All clear, ${nick} ✨`
 }
@@ -88,6 +96,8 @@ const Home = ({ navigate, setDate }) => {
           <AppText style={styles.highlight}>{prediction}</AppText>
         </View>
       )}
+
+      <PhaseTip phase={phase} cycleDayNumber={cycleDayNumber} />
 
       <PhaseVisuals phase={phase} />
 

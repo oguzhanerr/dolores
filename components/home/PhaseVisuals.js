@@ -1,8 +1,9 @@
 import React, { useEffect, useRef } from 'react'
+import PropTypes from 'prop-types'
 import { Animated, Easing, StyleSheet, View } from 'react-native'
 import Svg, { Path, Circle, G, Line } from 'react-native-svg'
 import AppText from '../common/app-text'
-import { Colors, Sizes, Spacing } from '../../styles'
+import { Colors, Fonts, Sizes, Spacing } from '../../styles'
 
 const AnimatedCircle = Animated.createAnimatedComponent(Circle)
 
@@ -50,17 +51,24 @@ const ArmMuscle = ({ level }) => {
     Animated.spring(anim, { toValue: level, friction: 5, tension: 40, useNativeDriver: false }).start()
   }, [level])
 
-  const rotate = anim.interpolate({ inputRange: [0, 1], outputRange: ['65deg', '-50deg'] })
-  const bicepR = anim.interpolate({ inputRange: [0, 1], outputRange: [3, 20] })
+  // A flexed arm needs a bent elbow to read as one: a horizontal upper arm, a
+  // forearm going straight up off it, and a fist on top. The bicep is the part
+  // that grows with energy.
+  const rotate = anim.interpolate({ inputRange: [0, 1], outputRange: ['26deg', '-8deg'] })
+  const bicepR = anim.interpolate({ inputRange: [0, 1], outputRange: [5, 20] })
   const color = levelColor(level)
 
   return (
     <Animated.View style={{ transform: [{ rotate }] }}>
-      <Svg width={54} height={100} viewBox="0 0 54 100">
-        <Path d="M 20 4 Q 34 4 34 18 L 32 54 Q 32 62 27 62 Q 22 62 22 54 L 20 18 Q 20 4 20 4 Z" fill={color} />
-        <AnimatedCircle cx={38} cy={28} r={bicepR} fill={color} />
-        <Path d="M 22 62 Q 22 62 32 62 L 34 88 Q 30 98 24 98 Q 19 98 19 88 Z" fill={color} />
-        <Circle cx={26} cy={90} r={10} fill={color} />
+      <Svg width={92} height={92} viewBox="0 0 100 100">
+        {/* upper arm, shoulder on the left, elbow on the right */}
+        <Path d="M 22 56 L 56 56 Q 70 56 70 69 Q 70 82 56 82 L 22 82 Q 8 82 8 69 Q 8 56 22 56 Z" fill={color} />
+        {/* the bicep, bulging up out of the upper arm */}
+        <AnimatedCircle cx={34} cy={56} r={bicepR} fill={color} />
+        {/* forearm, rising from the elbow */}
+        <Path d="M 46 76 L 70 76 L 70 38 Q 70 24 58 24 Q 46 24 46 38 Z" fill={color} />
+        {/* fist */}
+        <Circle cx={58} cy={27} r={14} fill={color} />
       </Svg>
     </Animated.View>
   )
@@ -232,7 +240,7 @@ const MoodMeter = ({ phase }) => {
                 {active('itIsWhatItIs') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
               </View>
               <View style={[styles.meterBlock, { flex: 34, backgroundColor: '#7B9BB5' }]}>
-                <AppText style={styles.meterText}>It's so{'\n'}over</AppText>
+                <AppText style={styles.meterText}>{"It's so"}{'\n'}over</AppText>
                 <View style={styles.momCorner}>
                   <AppText style={styles.momText}>Mom would{'\n'}be sad</AppText>
                   {active('momWouldBeSad') && <View style={[StyleSheet.absoluteFill, styles.activeOverlay]} />}
@@ -293,26 +301,42 @@ const PhaseVisuals = ({ phase }) => {
   )
 }
 
+const levelShape = PropTypes.number
+const colorShape = PropTypes.string
+
+AxisArrow.propTypes = {
+  length: PropTypes.number,
+  vertical: PropTypes.bool,
+}
+ArmMuscle.propTypes = { level: levelShape }
+HardShape.propTypes = { color: colorShape }
+SemiShape.propTypes = { color: colorShape }
+LimpShape.propTypes = { color: colorShape }
+Desire.propTypes = { level: levelShape }
+MoodMeter.propTypes = { phase: PropTypes.string }
+VibeCard.propTypes = {
+  title: PropTypes.string,
+  children: PropTypes.node,
+}
+PhaseVisuals.propTypes = { phase: PropTypes.string }
+
 export default PhaseVisuals
 
 const METER_W = 200
 const METER_H = 190
-const METER_LEFT_W = 120   // 60% of 200, exact integer
-const METER_RIGHT_W = 80   // 40% of 200, exact integer
-const BLOCK_TOP_H = 80     // ~42% of 190
-const BLOCK_MID_H = 46     // ~24% of 190
-const BLOCK_BOT_H = 64     // ~34% of 190, 80+46+64=190 exact
 
 const styles = StyleSheet.create({
   column: {
     flexDirection: 'column',
     marginTop: Spacing.base,
-    gap: 10,
+    gap: Spacing.small,
   },
   card: {
     alignItems: 'center',
-    backgroundColor: 'white',
+    backgroundColor: Colors.white,
     borderRadius: 16,
+    borderWidth: 2,
+    borderColor: Colors.purpleLight,
     paddingVertical: Spacing.base,
     paddingHorizontal: Spacing.small,
   },
@@ -325,7 +349,8 @@ const styles = StyleSheet.create({
     height: 100,
   },
   cardTitle: {
-    color: Colors.greyDark,
+    color: Colors.turquoiseDark,
+    fontFamily: Fonts.bold,
     fontSize: Sizes.footnote,
     marginTop: Spacing.tiny,
     textTransform: 'uppercase',
